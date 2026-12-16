@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sebasti%C3%A1n%20Torres&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Engineer%20%C2%B7%20Software%20Engineer&descAlignY=58&descSize=18" alt="Header"/>
+<img width="100%" src="assets/header.svg" alt="Sebastián Torres · Data Engineer · Software Engineer"/>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -103,5 +103,3 @@ class Sebastian:
 | [**Call Center Analytics**](https://github.com/JsebastianT/call-center-analytics) | Airflow loads voicebot calls daily; dbt builds contact-center KPIs with 22 data tests | Airflow · dbt · PostgreSQL |
 | [**Florida Weather Pipeline**](https://github.com/JsebastianT/florida-weather-pipeline) | ETL that runs itself every day on GitHub Actions and publishes fresh charts | Python · pandas · GitHub Actions |
 | [**Appointments API**](https://github.com/JsebastianT/appointments-api) | REST API for medical scheduling with double-booking detection and OpenAPI docs | Java 21 · Spring Boot · Flyway |
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="Footer"/>
