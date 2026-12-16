@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160" role="img" aria-label="Let's build something with data">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0d2536"/><stop offset="0.45" stop-color="#0b1a2b"/><stop offset="1" stop-color="#070b14"/>
+  </linearGradient>
+  <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+    <path d="M25 0H0V25" fill="none" stroke="#1b3348" stroke-width="0.6"/>
+  </pattern>
+  <radialGradient id="vignette" cx="0.5" cy="0.5" r="0.6">
+    <stop offset="0" stop-color="#0b1a2b" stop-opacity="0.95"/><stop offset="1" stop-color="#0b1a2b" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+    <feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<style>
+  .msg { font: 600 24px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #f0f6fc; }
+  .sub { font: 15px 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; fill: #58d5ff; }
+  .bus { fill: none; stroke: #1f6feb; stroke-width: 1.4; opacity: .55; }
+  .node { fill: #0d2536; stroke: #388bfd; stroke-width: 1.4; animation: pulse 2.8s ease-in-out infinite; }
+  @keyframes pulse { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+</style>
+<rect width="1000" height="160" rx="14" fill="url(#bg)"/>
+<rect width="1000" height="160" rx="14" fill="url(#grid)" opacity="0.55"/>
+<ellipse cx="500.0" cy="80.0" rx="300" ry="70" fill="url(#vignette)"/>
+<path id="f0" class="bus" d="M0 30 H150 V55 H250"/>
+<circle class="node" cx="250" cy="55" r="4" style="animation-delay:0.0s"/>
+<circle r="2.6" fill="#7ee0ff" filter="url(#glow)"><animateMotion dur="2.4s" begin="-0.00s" repeatCount="indefinite"><mpath href="#f0"/></animateMotion></circle>
+<circle r="2.6" fill="#7ee0ff" filter="url(#glow)"><animateMotion dur="2.4s" begin="-1.20s" repeatCount="indefinite"><mpath href="#f0"/></animateMotion></circle>
+<path id="f1" class="bus" d="M0 130 H120 V105 H240"/>
+<circle class="node" cx="240" cy="105" r="4" style="animation-delay:0.4s"/>
+<circle r="2.6" fill="#7ee0ff" filter="url(#glow)"><animateMotion dur="2.8s" begin="-0.50s" repeatCount="indefinite"><mpath href="#f1"/></animateMotion></circle>
+<circle r="2.6" fill="#7ee0ff" filter="url(#glow)"><animateMotion dur="2.8s" begin="-1.90s" repeatCount="indefinite"><mpath href="#f1"/></animateMotion></circle>
+<path id="f2" class="bus" d="M1000 30 H850 V55 H750"/>
+<circle class="node" cx="750" cy="55" r="4" style="animation-delay:0.8s"/>
+<circle r="2.6" fill="#7ee0ff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-1.00s" repeatCount="indefinite"><mpath href="#f2"/></animateMotion></circle>
+<circle r="2.6" fill="#7ee0ff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.60s" repeatCount="indefinite"><mpath href="#f2"/></animateMotion></circle>
+<path id="f3" class="bus" d="M1000 130 H880 V105 H760"/>
+<circle class="node" cx="760" cy="105" r="4" style="animation-delay:1.2s"/>
+<circle r="2.6" fill="#7ee0ff" filter="url(#glow)"><animateMotion dur="2.4s" begin="-1.50s" repeatCount="indefinite"><mpath href="#f3"/></animateMotion></circle>
+<circle r="2.6" fill="#7ee0ff" filter="url(#glow)"><animateMotion dur="2.4s" begin="-2.70s" repeatCount="indefinite"><mpath href="#f3"/></animateMotion></circle>
+<path id="f4" class="bus" d="M0 80 H190"/>
+<circle class="node" cx="190" cy="80" r="4" style="animation-delay:1.6s"/>
+<circle r="2.6" fill="#7ee0ff" filter="url(#glow)"><animateMotion dur="2.8s" begin="-2.00s" repeatCount="indefinite"><mpath href="#f4"/></animateMotion></circle>
+<circle r="2.6" fill="#7ee0ff" filter="url(#glow)"><animateMotion dur="2.8s" begin="-3.40s" repeatCount="indefinite"><mpath href="#f4"/></animateMotion></circle>
+<path id="f5" class="bus" d="M1000 80 H810"/>
+<circle class="node" cx="810" cy="80" r="4" style="animation-delay:2.0s"/>
+<circle r="2.6" fill="#7ee0ff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.50s" repeatCount="indefinite"><mpath href="#f5"/></animateMotion></circle>
+<circle r="2.6" fill="#7ee0ff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-4.10s" repeatCount="indefinite"><mpath href="#f5"/></animateMotion></circle>
+<text class="msg" x="500.0" y="74" text-anchor="middle">Let's build something with data</text>
+<text class="sub" x="500.0" y="106" text-anchor="middle">open to remote Data Engineer roles</text>
+</svg>

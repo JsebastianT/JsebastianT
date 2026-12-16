@@ -11,9 +11,6 @@
   <a href="mailto:sebastorres325@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </p>
 
-<p align="center">
-  <img src="assets/terminal.svg" alt="Terminal replaying results from my projects: 2M trips processed with Spark, 3,000 Kafka events counted exactly once, 7/7 semantic searches matched, 22 dbt tests passed" width="100%"/>
-</p>
 
 ---
 
@@ -103,3 +100,5 @@ class Sebastian:
 | [**Call Center Analytics**](https://github.com/JsebastianT/call-center-analytics) | Airflow loads voicebot calls daily; dbt builds contact-center KPIs with 22 data tests | Airflow · dbt · PostgreSQL |
 | [**Florida Weather Pipeline**](https://github.com/JsebastianT/florida-weather-pipeline) | ETL that runs itself every day on GitHub Actions and publishes fresh charts | Python · pandas · GitHub Actions |
 | [**Appointments API**](https://github.com/JsebastianT/appointments-api) | REST API for medical scheduling with double-booking detection and OpenAPI docs | Java 21 · Spring Boot · Flyway |
+
+<img width="100%" src="assets/footer.svg" alt="Let's build something with data · open to remote Data Engineer roles"/>
