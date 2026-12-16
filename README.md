@@ -25,7 +25,7 @@ class Sebastian:
     built       = ["AI voicebot microservices", "REST APIs", "SQL & Python data pipelines"]
     deployed_on = ["Google Cloud Platform", "AWS"]
     studying    = "B.S. Information Technology - Software Systems Development"
-    exploring   = ["Apache Airflow", "dbt", "BigQuery"]
+    exploring   = ["Airflow", "dbt", "BigQuery", "Spark", "Kafka"]
 
     def looking_for(self):
         return "Data Engineer · Backend · Software Engineer roles (Tampa or remote)"
@@ -59,8 +59,10 @@ class Sebastian:
       <img src="https://img.shields.io/badge/ETL_pipelines-0f766e?style=flat-square" alt="ETL pipelines"/>
       <img src="https://img.shields.io/badge/REST_APIs-1e40af?style=flat-square" alt="REST APIs"/>
       <img src="https://img.shields.io/badge/Microservices-6d28d9?style=flat-square" alt="Microservices"/>
+      <img src="https://img.shields.io/badge/matplotlib-11557C?style=flat-square" alt="matplotlib"/>
       <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
       <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD"/>
+      <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose"/>
     </td>
   </tr>
   <tr>
@@ -69,6 +71,11 @@ class Sebastian:
       <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
       <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt"/>
       <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"/>
+      <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark"/>
+      <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka"/>
+      <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake"/>
+      <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
     </td>
   </tr>
 </table>
