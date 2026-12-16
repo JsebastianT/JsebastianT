@@ -8,8 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastian-torres-data"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:sebastorres325@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=JsebastianT&style=for-the-badge&color=0e75b6&label=Profile+views" alt="Profile views"/>
+  <a href="mailto:sebastorres325@gmail.com"><img src="https://img.shields.io/badge/sebastorres325%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="sebastorres325@gmail.com"/></a>
 </p>
 
 ---
@@ -89,12 +88,5 @@ class Sebastian:
 **Florida Weather Pipeline**: an end-to-end ETL that runs every day on GitHub Actions. It pulls hourly weather data for five Florida cities, validates it with pandas, loads it into PostgreSQL and publishes fresh charts to its README.
 
 `Python` `pandas` `SQLAlchemy` `PostgreSQL` `Docker` `GitHub Actions` `pytest`
-
-## 🐍 Contribution activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JsebastianT/JsebastianT/output/github-snake-dark.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/JsebastianT/JsebastianT/output/github-snake.svg" alt="Contribution snake"/>
-</picture>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="Footer"/>
