@@ -7,12 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sebastian-torres-data"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:sebastorres325@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://www.linkedin.com/in/sebastian-torres-data"><img height="30" src="https://img.shields.io/badge/LinkedIn-0d2536?style=flat-square&logo=linkedin&logoColor=58d5ff&labelColor=0d2536" alt="LinkedIn"/></a>
+  <a href="mailto:sebastorres325@gmail.com"><img height="30" src="https://img.shields.io/badge/Gmail-0d2536?style=flat-square&logo=gmail&logoColor=58d5ff&labelColor=0d2536" alt="Gmail"/></a>
 </p>
-
-
----
 
 ## 👨‍💻 About me
 
