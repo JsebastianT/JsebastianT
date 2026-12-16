@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=640&lines=I+build+the+systems+behind+the+data+%F0%9F%9B%A0%EF%B8%8F;Pipelines+that+turn+raw+data+into+decisions;Python+%C2%B7+SQL+%C2%B7+Java+%C2%B7+GCP+%C2%B7+AWS;Based+in+Tampa%2C+FL+%F0%9F%8C%B4+%C2%B7+Open+to+new+roles" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=680&lines=I+build+the+systems+behind+the+data+%F0%9F%9B%A0%EF%B8%8F;From+raw+data+to+decisions%3A+ETL+%C2%B7+SQL+%C2%B7+APIs;Python+%C2%B7+Java+%C2%B7+GCP+%C2%B7+AWS+%C2%B7+Docker;Based+in+Tampa%2C+FL+%F0%9F%8C%B4+%C2%B7+Open+to+new+roles" alt="Typing intro"/>
   </a>
 </p>
 
@@ -18,13 +18,14 @@
 
 ```python
 class Sebastian:
-    role       = "Data Engineer & Software Engineer"
-    location   = "Tampa, FL 🌴"
-    experience = "4+ years in software and data"
-    highlight  = "Promoted from Data Analyst to Data Engineer in 1 year"
-    built      = ["AI voicebot microservices", "REST APIs", "SQL & Python data pipelines"]
-    cloud      = ["Google Cloud Platform", "AWS"]
-    studying   = "B.S. Information Technology - Software Systems Development"
+    role        = "Data Engineer & Software Engineer"
+    location    = "Tampa, FL 🌴"
+    experience  = "4+ years in software and data"
+    highlight   = "Promoted from Data Analyst to Data Engineer in 1 year"
+    built       = ["AI voicebot microservices", "REST APIs", "SQL & Python data pipelines"]
+    deployed_on = ["Google Cloud Platform", "AWS"]
+    studying    = "B.S. Information Technology - Software Systems Development"
+    exploring   = ["Apache Airflow", "dbt", "BigQuery"]
 
     def looking_for(self):
         return "Data Engineer · Backend · Software Engineer roles (Tampa or remote)"
@@ -34,32 +35,53 @@ class Sebastian:
 
 <table>
   <tr>
-    <td align="center"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,java&theme=dark" alt="Languages"/></td>
+    <td align="center" width="170"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,java,js,php&theme=dark" alt="Python, Java, JavaScript, PHP"/></td>
   </tr>
   <tr>
-    <td align="center"><b>Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="Databases"/></td>
+    <td align="center"><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="PostgreSQL, MySQL, MongoDB"/></td>
   </tr>
   <tr>
     <td align="center"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=spring,flask&theme=dark" alt="Backend"/></td>
+    <td><img src="https://skillicons.dev/icons?i=spring,flask,nodejs&theme=dark" alt="Spring Boot, Flask, Node.js"/></td>
   </tr>
   <tr>
     <td align="center"><b>Cloud & DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=gcp,aws,docker,git,githubactions&theme=dark" alt="Cloud and DevOps"/></td>
+    <td><img src="https://skillicons.dev/icons?i=gcp,aws,docker,git,githubactions&theme=dark" alt="GCP, AWS, Docker, Git, GitHub Actions"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Data & practices</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
+      <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
+      <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
+      <img src="https://img.shields.io/badge/ETL_pipelines-0f766e?style=flat-square" alt="ETL pipelines"/>
+      <img src="https://img.shields.io/badge/REST_APIs-1e40af?style=flat-square" alt="REST APIs"/>
+      <img src="https://img.shields.io/badge/Microservices-6d28d9?style=flat-square" alt="Microservices"/>
+      <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
+      <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Exploring now 🌱</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
+      <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt"/>
+      <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"/>
+    </td>
   </tr>
 </table>
 
 ## 🚀 Featured project
 
-<p>
-  <a href="https://github.com/JsebastianT/florida-weather-pipeline">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JsebastianT&repo=florida-weather-pipeline&theme=tokyonight&hide_border=true&border_radius=10" alt="florida-weather-pipeline"/>
-  </a>
-</p>
+<a href="https://github.com/JsebastianT/florida-weather-pipeline">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JsebastianT&repo=florida-weather-pipeline&theme=tokyonight&hide_border=true&border_radius=10" alt="florida-weather-pipeline"/>
+</a>
 
-> End-to-end ETL that pulls hourly weather data for five Florida cities, validates it with pandas and loads it into PostgreSQL. Idempotent upserts, run logging, Docker Compose and CI with GitHub Actions.
+**Florida Weather Pipeline**: an end-to-end ETL that runs every day on GitHub Actions. It pulls hourly weather data for five Florida cities, validates it with pandas, loads it into PostgreSQL and publishes fresh charts to its README.
+
+`Python` `pandas` `SQLAlchemy` `PostgreSQL` `Docker` `GitHub Actions` `pytest`
 
 ## 🐍 Contribution activity
 
