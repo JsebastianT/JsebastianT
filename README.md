@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=680&lines=I+build+the+systems+behind+the+data+%F0%9F%9B%A0%EF%B8%8F;4%2B+years+building+data+%26+backend+systems;Python+%C2%B7+Java+%C2%B7+GCP+%C2%B7+AWS+%C2%B7+Docker;Based+in+Tampa%2C+FL+%F0%9F%8C%B4+%C2%B7+Open+to+new+roles" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=680&lines=I+build+the+systems+behind+the+data+%F0%9F%9B%A0%EF%B8%8F;4%2B+years+building+data+%26+backend+systems;Python+%C2%B7+Java+%C2%B7+GCP+%C2%B7+AWS+%C2%B7+Docker;Based+in+Tampa%2C+FL+%F0%9F%8C%B4+%C2%B7+Open+to+remote+roles" alt="Typing intro"/>
   </a>
 </p>
 
@@ -27,7 +27,7 @@ class Sebastian:
     exploring   = ["Airflow", "dbt", "BigQuery", "Spark", "Kafka"]
 
     def looking_for(self):
-        return "Data Engineer · Backend · Software Engineer roles (Tampa or remote)"
+        return "Data Engineer · Backend · Software Engineer roles (remote first, or Tampa)"
 ```
 
 ## 🧰 Tech stack
