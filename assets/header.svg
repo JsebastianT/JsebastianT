@@ -19,7 +19,7 @@
 <style>
   .name { font: 700 50px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #f0f6fc; letter-spacing: 1px; }
   .role { font: 500 19px 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; fill: #58d5ff; }
-  .stack { font: 13px 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; fill: #7d8fa3; letter-spacing: 1px; }
+  .stack { font: 16px 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; fill: #a5b8cc; letter-spacing: 1px; }
   .trace { fill: none; stroke: #1f6feb; stroke-width: 1.4; opacity: .55; }
   .node { fill: #0d2536; stroke: #388bfd; stroke-width: 1.4; }
   .blink { animation: blink 1s steps(1) infinite; }
@@ -61,7 +61,6 @@
 <circle class="node pulse" cx="820" cy="215" r="4" style="animation-delay:2.7s"/>
 <circle r="2.6" fill="#7ee0ff" filter="url(#dotglow)"><animateMotion dur="3.1s" begin="-4.05s" repeatCount="indefinite"><mpath href="#t9"/></animateMotion></circle>
 <text class="name" x="500.0" y="112" text-anchor="middle" filter="url(#glow)">Sebastián Torres</text>
-<text class="role" x="494.0" y="152" text-anchor="middle">&gt; Data Engineer · Software Engineer</text>
-<rect class="blink" x="696.0" y="137" width="10" height="19" fill="#58d5ff"/>
-<text class="stack" x="500.0" y="196" text-anchor="middle">python · sql · spark · kafka · airflow · dbt · gcp · aws</text>
+<text class="role" x="494.0" y="152" text-anchor="middle">&gt; Data Engineer · Software Engineer<tspan class="blink">▍</tspan></text>
+<text class="stack" x="500.0" y="200" text-anchor="middle">python · sql · spark · kafka · airflow · dbt · gcp · aws</text>
 </svg>

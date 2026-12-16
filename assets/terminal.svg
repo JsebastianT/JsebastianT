@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" role="img" aria-label="Terminal showing results from my projects">
 <style>
-  .mono { font: 14px 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .mono { font: 15px 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
   .prompt { fill: #3fb950; font-weight: 600; }
   .cmd { fill: #e6edf3; }
   .ok { fill: #7ee787; }
@@ -16,19 +16,19 @@
 <defs>
 <clipPath id="c0"><rect x="28" y="62" height="22" width="0">
   <animate attributeName="width" dur="22.0s" repeatCount="indefinite" calcMode="linear"
-    values="16.8;16.8;281.2;281.2;16.8" keyTimes="0;0.0273;0.0907;0.9864;1"/></rect></clipPath>
+    values="16.8;16.8;800;800;16.8" keyTimes="0;0.0273;0.0907;0.9864;1"/></rect></clipPath>
 <clipPath id="c2"><rect x="28" y="114" height="22" width="0">
   <animate attributeName="width" dur="22.0s" repeatCount="indefinite" calcMode="linear"
-    values="16.8;16.8;491.20000000000005;491.20000000000005;16.8" keyTimes="0;0.1316;0.2461;0.9864;1"/></rect></clipPath>
+    values="16.8;16.8;800;800;16.8" keyTimes="0;0.1316;0.2461;0.9864;1"/></rect></clipPath>
 <clipPath id="c4"><rect x="28" y="166" height="22" width="0">
   <animate attributeName="width" dur="22.0s" repeatCount="indefinite" calcMode="linear"
-    values="16.8;16.8;508.0;508.0;16.8" keyTimes="0;0.2870;0.4057;0.9864;1"/></rect></clipPath>
+    values="16.8;16.8;800;800;16.8" keyTimes="0;0.2870;0.4057;0.9864;1"/></rect></clipPath>
 <clipPath id="c6"><rect x="28" y="218" height="22" width="0">
   <animate attributeName="width" dur="22.0s" repeatCount="indefinite" calcMode="linear"
-    values="16.8;16.8;390.40000000000003;390.40000000000003;16.8" keyTimes="0;0.4466;0.5366;0.9864;1"/></rect></clipPath>
+    values="16.8;16.8;800;800;16.8" keyTimes="0;0.4466;0.5366;0.9864;1"/></rect></clipPath>
 <clipPath id="c8"><rect x="28" y="270" height="22" width="0">
   <animate attributeName="width" dur="22.0s" repeatCount="indefinite" calcMode="linear"
-    values="16.8;16.8;71.2;71.2;16.8" keyTimes="0;0.5775;0.6048;0.9864;1"/></rect></clipPath>
+    values="16.8;16.8;800;800;16.8" keyTimes="0;0.5775;0.6048;0.9864;1"/></rect></clipPath>
 </defs>
 <g opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0136;0.9864"/>
   <text class="mono" x="28" y="78" clip-path="url(#c0)"><tspan class="prompt">$ </tspan><tspan class="cmd">cd taxi-trips-spark &amp;&amp; make data run</tspan></text></g>
@@ -51,5 +51,5 @@
 <g opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.6207;0.9864"/>
   <text class="mono who" x="28" y="312">Sebastián Torres · Data Engineer · open to remote roles</text></g>
 <g opacity="0"><animate attributeName="opacity" dur="22.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.6207;0.9864"/>
-  <rect x="496.0" y="299" width="8" height="16" fill="#79c0ff"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;1"/></rect></g>
+  <text class="mono prompt" x="28" y="338.0">$</text><rect x="44" y="325.0" width="9" height="17" fill="#79c0ff"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;1"/></rect></g>
 </svg>
