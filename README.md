@@ -55,12 +55,8 @@ class Sebastian:
       <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt"/>
       <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark"/>
       <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka"/>
-      <img src="https://img.shields.io/badge/LLMs_%26_embeddings-D97757?style=flat-square" alt="LLMs and embeddings"/>
-      <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"/>
       <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
-      <img src="https://img.shields.io/badge/ETL_pipelines-0f766e?style=flat-square" alt="ETL pipelines"/>
-      <img src="https://img.shields.io/badge/REST_APIs-1e40af?style=flat-square" alt="REST APIs"/>
-      <img src="https://img.shields.io/badge/Microservices-6d28d9?style=flat-square" alt="Microservices"/>
+      <img src="https://img.shields.io/badge/LLMs_%26_embeddings-FFB000?style=flat-square&logo=huggingface&logoColor=white" alt="LLMs and embeddings"/>
       <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD"/>
     </td>
   </tr>
