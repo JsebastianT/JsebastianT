@@ -25,7 +25,6 @@ class Sebastian:
     built      = ["AI voicebot microservices", "REST APIs", "SQL & Python data pipelines"]
     cloud      = ["Google Cloud Platform", "AWS"]
     studying   = "B.S. Information Technology - Software Systems Development"
-    languages  = {"Spanish": "native", "English": "professional"}
 
     def looking_for(self):
         return "Data Engineer · Backend · Software Engineer roles (Tampa or remote)"
