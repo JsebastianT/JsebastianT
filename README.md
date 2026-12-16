@@ -49,24 +49,11 @@ class Sebastian:
   </tr>
   <tr>
     <td align="center"><b>Data & practices</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-      <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
-      <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xMiAzIDIgOGwxMCA1IDEwLTV6Ii8%2BPHBhdGggZD0ibTIgMTMgMTAgNSAxMC01Ii8%2BPHBhdGggZD0ibTIgMTcuNSAxMCA1IDEwLTUiIG9wYWNpdHk9Ii42Ii8%2BPC9zdmc%2B" alt="dbt"/>
-      <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark"/>
-      <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka"/>
-      <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
-      <img src="https://img.shields.io/badge/LLMs_%26_embeddings-FFB000?style=flat-square&logo=huggingface&logoColor=white" alt="LLMs and embeddings"/>
-      <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD"/>
-    </td>
+    <td><img src="assets/stack-data.svg" alt="SQL, Apache Airflow, dbt, Apache Spark, Apache Kafka, pandas, LLMs and embeddings, REST APIs, Microservices"/></td>
   </tr>
   <tr>
     <td align="center"><b>Exploring now 🌱</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"/>
-      <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
-      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-    </td>
+    <td><img src="assets/stack-exploring.svg" alt="BigQuery, Terraform, Kubernetes"/></td>
   </tr>
 </table>
 
