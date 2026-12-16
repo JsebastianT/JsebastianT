@@ -35,19 +35,19 @@ class Sebastian:
 <table>
   <tr>
     <td align="center"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,java,js,php&theme=dark" alt="Languages"/></td>
+    <td><img src="https://skillicons.dev/icons?i=python,java&theme=dark" alt="Languages"/></td>
   </tr>
   <tr>
     <td align="center"><b>Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="Databases"/></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="Databases"/></td>
   </tr>
   <tr>
     <td align="center"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=spring,flask,nodejs&theme=dark" alt="Backend"/></td>
+    <td><img src="https://skillicons.dev/icons?i=spring,flask&theme=dark" alt="Backend"/></td>
   </tr>
   <tr>
     <td align="center"><b>Cloud & DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=gcp,aws,docker,git,github,githubactions,linux&theme=dark" alt="Cloud and DevOps"/></td>
+    <td><img src="https://skillicons.dev/icons?i=gcp,aws,docker,git,githubactions&theme=dark" alt="Cloud and DevOps"/></td>
   </tr>
 </table>
 
