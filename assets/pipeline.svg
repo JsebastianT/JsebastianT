@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="215" viewBox="0 0 900 215" role="img" aria-label="Data pipeline: sources, ingest, process, store, serve">
+<style>
+  .title { font: 700 15px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; letter-spacing: .5px; }
+  .stage { font: 700 11px 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 1.6px; }
+  .tool { font: 500 13px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; }
+  .box { fill: #f6f8fa; stroke-width: 1.5; }
+  .flow { fill: none; stroke: #8c959f; stroke-width: 2; stroke-dasharray: 6 6; animation: flow 1s linear infinite; }
+  .glow { animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes flow { to { stroke-dashoffset: -12; } }
+  @keyframes pulse { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+  @media (prefers-color-scheme: dark) {
+    .title, .tool { fill: #e6edf3; }
+    .box { fill: #161b22; }
+    .flow { stroke: #6e7681; }
+  }
+</style>
+<text class="title" x="450.0" y="30" text-anchor="middle">How I move data: from raw events to answers</text>
+<g>
+  <rect class="box" x="6.0" y="70" width="136" height="128" rx="12" stroke="#257de0"/>
+  <rect class="glow" x="6.0" y="70" width="136" height="4" rx="2" fill="#257de0" style="animation-delay:0.0s"/>
+  <text class="stage" x="74.0" y="100" text-anchor="middle" fill="#257de0">SOURCES</text>
+  <text class="tool" x="74.0" y="128" text-anchor="middle">APIs</text>
+  <text class="tool" x="74.0" y="150" text-anchor="middle">Events</text>
+  <text class="tool" x="74.0" y="172" text-anchor="middle">Call logs</text>
+</g>
+<path id="p0" class="flow" d="M146.0 134.0 L190.0 134.0"/>
+<polygon points="189.0,129.0 195.0,134.0 189.0,139.0" fill="#8c959f"/>
+<circle r="4.5" fill="#257de0"><animateMotion dur="1.6s" begin="-0.0s" repeatCount="indefinite"><mpath href="#p0"/></animateMotion></circle>
+<circle r="3" fill="#00b894" opacity=".8"><animateMotion dur="1.6s" begin="-0.8s" repeatCount="indefinite"><mpath href="#p0"/></animateMotion></circle>
+<g>
+  <rect class="box" x="194.0" y="70" width="136" height="128" rx="12" stroke="#00b894"/>
+  <rect class="glow" x="194.0" y="70" width="136" height="4" rx="2" fill="#00b894" style="animation-delay:0.6s"/>
+  <text class="stage" x="262.0" y="100" text-anchor="middle" fill="#00b894">INGEST</text>
+  <text class="tool" x="262.0" y="139" text-anchor="middle">Kafka</text>
+  <text class="tool" x="262.0" y="161" text-anchor="middle">Airflow</text>
+</g>
+<path id="p1" class="flow" d="M334.0 134.0 L378.0 134.0"/>
+<polygon points="377.0,129.0 383.0,134.0 377.0,139.0" fill="#8c959f"/>
+<circle r="4.5" fill="#00b894"><animateMotion dur="1.6s" begin="-0.6s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+<circle r="3" fill="#f47230" opacity=".8"><animateMotion dur="1.6s" begin="-1.4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+<g>
+  <rect class="box" x="382.0" y="70" width="136" height="128" rx="12" stroke="#f47230"/>
+  <rect class="glow" x="382.0" y="70" width="136" height="4" rx="2" fill="#f47230" style="animation-delay:1.2s"/>
+  <text class="stage" x="450.0" y="100" text-anchor="middle" fill="#f47230">PROCESS</text>
+  <text class="tool" x="450.0" y="128" text-anchor="middle">Spark</text>
+  <text class="tool" x="450.0" y="150" text-anchor="middle">dbt</text>
+  <text class="tool" x="450.0" y="172" text-anchor="middle">pandas</text>
+</g>
+<path id="p2" class="flow" d="M522.0 134.0 L566.0 134.0"/>
+<polygon points="565.0,129.0 571.0,134.0 565.0,139.0" fill="#8c959f"/>
+<circle r="4.5" fill="#f47230"><animateMotion dur="1.6s" begin="-1.2s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+<circle r="3" fill="#d9a400" opacity=".8"><animateMotion dur="1.6s" begin="-2.0s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+<g>
+  <rect class="box" x="570.0" y="70" width="136" height="128" rx="12" stroke="#d9a400"/>
+  <rect class="glow" x="570.0" y="70" width="136" height="4" rx="2" fill="#d9a400" style="animation-delay:1.7999999999999998s"/>
+  <text class="stage" x="638.0" y="100" text-anchor="middle" fill="#d9a400">STORE</text>
+  <text class="tool" x="638.0" y="128" text-anchor="middle">PostgreSQL</text>
+  <text class="tool" x="638.0" y="150" text-anchor="middle">pgvector</text>
+  <text class="tool" x="638.0" y="172" text-anchor="middle">Parquet</text>
+</g>
+<path id="p3" class="flow" d="M710.0 134.0 L754.0 134.0"/>
+<polygon points="753.0,129.0 759.0,134.0 753.0,139.0" fill="#8c959f"/>
+<circle r="4.5" fill="#d9a400"><animateMotion dur="1.6s" begin="-1.8s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+<circle r="3" fill="#e2569a" opacity=".8"><animateMotion dur="1.6s" begin="-2.6s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+<g>
+  <rect class="box" x="758.0" y="70" width="136" height="128" rx="12" stroke="#e2569a"/>
+  <rect class="glow" x="758.0" y="70" width="136" height="4" rx="2" fill="#e2569a" style="animation-delay:2.4s"/>
+  <text class="stage" x="826.0" y="100" text-anchor="middle" fill="#e2569a">SERVE</text>
+  <text class="tool" x="826.0" y="128" text-anchor="middle">REST APIs</text>
+  <text class="tool" x="826.0" y="150" text-anchor="middle">AI search</text>
+  <text class="tool" x="826.0" y="172" text-anchor="middle">Dashboards</text>
+</g>
+</svg>
