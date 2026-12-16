@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="498.0" height="15" viewBox="0 0 498.0 15">
+<g fill="#8b949e" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600">
+  <text x="24.00" y="11" text-anchor="middle">SQL</text>
+  <text x="80.25" y="11" text-anchor="middle">Airflow</text>
+  <text x="136.50" y="11" text-anchor="middle">dbt</text>
+  <text x="192.75" y="11" text-anchor="middle">Spark</text>
+  <text x="249.00" y="11" text-anchor="middle">Kafka</text>
+  <text x="305.25" y="11" text-anchor="middle">pandas</text>
+  <text x="361.50" y="11" text-anchor="middle">LLMs</text>
+  <text x="417.75" y="11" text-anchor="middle">REST API</text>
+  <text x="498.0" y="11" text-anchor="end">Microservices</text>
+</g>
+</svg>

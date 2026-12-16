@@ -33,27 +33,27 @@ class Sebastian:
 <table>
   <tr>
     <td align="center" width="170"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,java,js,php&theme=dark" alt="Python, Java, JavaScript, PHP"/></td>
+    <td><img src="https://skillicons.dev/icons?i=python,java,js,php&theme=dark" alt="Python, Java, JavaScript, PHP"/><br><img src="assets/labels-languages.svg" alt=""/></td>
   </tr>
   <tr>
     <td align="center"><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="PostgreSQL, MySQL, MongoDB"/></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="PostgreSQL, MySQL, MongoDB"/><br><img src="assets/labels-databases.svg" alt=""/></td>
   </tr>
   <tr>
     <td align="center"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=spring,flask,nodejs&theme=dark" alt="Spring Boot, Flask, Node.js"/></td>
+    <td><img src="https://skillicons.dev/icons?i=spring,flask,nodejs&theme=dark" alt="Spring Boot, Flask, Node.js"/><br><img src="assets/labels-backend.svg" alt=""/></td>
   </tr>
   <tr>
     <td align="center"><b>Cloud & DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=gcp,aws,docker,git,githubactions&theme=dark" alt="GCP, AWS, Docker, Git, GitHub Actions"/></td>
+    <td><img src="https://skillicons.dev/icons?i=gcp,aws,docker,git,githubactions&theme=dark" alt="GCP, AWS, Docker, Git, GitHub Actions"/><br><img src="assets/labels-cloud.svg" alt=""/></td>
   </tr>
   <tr>
     <td align="center"><b>Data & practices</b></td>
-    <td><img src="assets/stack-data.svg" alt="SQL, Apache Airflow, dbt, Apache Spark, Apache Kafka, pandas, LLMs and embeddings, REST APIs, Microservices"/></td>
+    <td><img src="assets/stack-data.svg" alt="SQL, Apache Airflow, dbt, Apache Spark, Apache Kafka, pandas, LLMs and embeddings, REST APIs, Microservices"/><br><img src="assets/labels-data.svg" alt=""/></td>
   </tr>
   <tr>
     <td align="center"><b>Exploring now 🌱</b></td>
-    <td><img src="assets/stack-exploring.svg" alt="BigQuery, Terraform, Kubernetes"/></td>
+    <td><img src="assets/stack-exploring.svg" alt="BigQuery, Terraform, Kubernetes"/><br><img src="assets/labels-exploring.svg" alt=""/></td>
   </tr>
 </table>
 

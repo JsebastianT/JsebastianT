@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="273.0" height="15" viewBox="0 0 273.0 15">
+<g fill="#8b949e" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600">
+  <text x="24.00" y="11" text-anchor="middle">GCP</text>
+  <text x="80.25" y="11" text-anchor="middle">AWS</text>
+  <text x="136.50" y="11" text-anchor="middle">Docker</text>
+  <text x="192.75" y="11" text-anchor="middle">Git</text>
+  <text x="249.00" y="11" text-anchor="middle">Actions</text>
+</g>
+</svg>
