@@ -7,7 +7,7 @@
   <text x="249.00" y="11" text-anchor="middle">Kafka</text>
   <text x="305.25" y="11" text-anchor="middle">pandas</text>
   <text x="361.50" y="11" text-anchor="middle">LLMs</text>
-  <text x="417.75" y="11" text-anchor="middle">REST API</text>
+  <text x="417.75" y="11" text-anchor="middle">REST</text>
   <text x="498.0" y="11" text-anchor="end">Microservices</text>
 </g>
 </svg>
