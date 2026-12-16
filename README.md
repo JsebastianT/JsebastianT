@@ -13,12 +13,6 @@
 
 ---
 
-## 🔀 What I build
-
-<p align="center">
-  <img src="assets/pipeline.svg" alt="Data pipeline: sources, ingest with Kafka and Airflow, process with Spark and dbt, store in PostgreSQL and pgvector, serve through APIs, AI search and dashboards" width="100%"/>
-</p>
-
 ## 👨‍💻 About me
 
 ```python
