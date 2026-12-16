@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastian-torres-data"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:sebastorres325@gmail.com"><img src="https://img.shields.io/badge/sebastorres325%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="sebastorres325@gmail.com"/></a>
+  <a href="mailto:sebastorres325@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </p>
 
 ---
